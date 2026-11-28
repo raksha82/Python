@@ -1,12 +1,15 @@
-name = "aakash "
-
-count =1
-first_letter=name[0]
-
-i=1
-while i < len(name) :
-    if first_letter == name[i] :
-        count += 1
-    i += 1
-
-print("No of times the letter " , first_letter , " present in name:",count)
+s = 'mahendrasinghdhoni'
+name = list(s)
+j = 0 
+while j < len(name):
+    letter = name[j]
+    count = 1
+    i = j+1
+    if letter != '*':
+        while i < len(name):
+            if letter == name[i]:
+                name[i] = '*'
+                count+=1
+            i+=1
+        print(letter, 'appeared for ', count, 'time(s)')
+    j+=1

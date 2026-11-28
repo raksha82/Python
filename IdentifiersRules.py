@@ -6,7 +6,15 @@ print(Name)
 
 
 Animal1="Tiger"
-2Animal ="Lion"
+Aniimal ="Lion"
 
 print(Animal1)
-print(2Animal)
+print(Aniimal)
+
+
+Student_No = 101
+print(Student_No)
+
+
+Student$name="Rakshan"
+print(Student$name)
