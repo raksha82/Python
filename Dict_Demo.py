@@ -114,10 +114,31 @@ else :
     print("All the marks are Above 60")
 
  
-      
+   
+
+tel = {'jack': 4098, 'sape': 4139}
+tel['guido'] = 4127
+tel['guido'] = 4127
+print(tel)
+tel['guido'] = 4199
+print(tel)
+
+print(tel['jack'])  
 
 
+empty_dict = {}
 
+employee = {'name':'raja','exp':5, 'city':'chennai'}
+print(employee)
+
+empty_dict = {}
+
+employee = {'name':'raja','exp':5, 'city':'chennai'}
+print(employee)
+
+print(employee['name'])
+employee['name'] = 'bala'
+print(employee)
 
 
     
