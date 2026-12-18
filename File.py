@@ -36,7 +36,7 @@ count=0
 for line in lines:
     for i in line:
       count = count+1
-      print(i)
+      
 
 print("No of character in Text : " , count)
 f.close()
