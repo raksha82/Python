@@ -9,4 +9,8 @@ for letter in name :
     count += 1
     
 print(f"Length of the String:{count}")
+
+#With Using Len()
+
+print(f"Length of the String:{len(name)}")
      
